@@ -1,0 +1,9 @@
+node_modules/
+.env
+
+Firebase-API/
+
+ai-study-bot-bd46b-firebase-adminsdk-fbsvc-637d4bfe18.json
+Backend/CONFIG.md
+
+.expo/
